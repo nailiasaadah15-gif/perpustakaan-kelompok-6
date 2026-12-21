@@ -34,7 +34,7 @@ Program digunakan untuk mengelola peminjaman buku, pengembalian buku, dan menghi
 | 3 | Nailia Sa'adah | NIM 260741032|
 | 4 | Arryni | NIM 260741018 |
 | 5 | Ardimas | NIM 260741026 |
-| 6 | Ezeng | 260741015 |
+| 6 | Ezeng | NIM 260741015 |
 
 
 ### Pembagian Tugas
