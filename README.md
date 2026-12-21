@@ -34,17 +34,17 @@ Program digunakan untuk mengelola peminjaman buku, pengembalian buku, dan menghi
 | 3 | Nailia Sa'adah | NIM 260741032|
 | 4 | Arryni | NIM 260741018 |
 | 5 | Ardimas | NIM 260741026 |
-| 6 | Nama anggota 6 | NIM |
+| 6 | Ezeng | 260741015 |
 
 
 ### Pembagian Tugas
-- Anggota 1: Menu utama.
-- Anggota 2: Daftar buku.
-- Anggota 3: Peminjaman buku.
-- Anggota 4: Pengembalian buku.
-- Anggota 5: Perhitungan denda.
-- Anggota 6: Pengujian program.
-- Anggota 7: Dokumentasi.
+- Ardimas: Menu utama.
+- Arryni: Daftar buku.
+- Nailia sa'adah: Peminjaman buku.
+- Marsanda: Pengembalian buku.
+- Subhan: Perhitungan denda.
+- Ezeng: Pengujian program.
+  
 
 ### Cara Menjalankan Program
 1. Instal Python 3.
